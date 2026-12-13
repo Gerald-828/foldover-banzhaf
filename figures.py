@@ -40,7 +40,7 @@ def mse_figure():
         a.set_ylabel("MSE")
     h, l = ax[0, 0].get_legend_handles_labels()
     fig.legend(h, l, loc="upper center", ncol=3, frameon=False, bbox_to_anchor=(0.5, 1.04), fontsize=6.5)
-    fig.savefig(os.path.join(C.FIGURES, "dv_mse.pdf"), bbox_inches="tight")
+    fig.savefig(os.path.join(C.FIGURES, "dv_mse.pdf"), bbox_inches="tight", metadata={"CreationDate": None})
 
 
 def spectrum_figure():
@@ -77,7 +77,7 @@ def spectrum_figure():
     ax[1].set_ylim(0, 1); ax[1].set_ylabel("share of $V$")
     ax[1].set_title("(b) composition of the utility", pad=12)
     ax[1].legend(frameon=False, fontsize=6, ncol=4, loc="upper center", bbox_to_anchor=(0.5, -0.17))
-    fig.savefig(os.path.join(C.FIGURES, "spectrum.pdf"), bbox_inches="tight")
+    fig.savefig(os.path.join(C.FIGURES, "spectrum.pdf"), bbox_inches="tight", metadata={"CreationDate": None})
 
 
 def knn_figure():
@@ -116,7 +116,7 @@ def knn_figure():
         a.set_xlabel("exact value"); a.set_title(title)
         a.legend(frameon=False, fontsize=6.5, loc="upper left")
     ax[1].set_ylabel("estimate")
-    fig.savefig(os.path.join(C.FIGURES, "knn.pdf"), bbox_inches="tight")
+    fig.savefig(os.path.join(C.FIGURES, "knn.pdf"), bbox_inches="tight", metadata={"CreationDate": None})
 
 
 def noise_figure():
@@ -136,7 +136,7 @@ def noise_figure():
     ax.set_ylabel("gain over best baseline")
     ax.set_yscale("log"); ax.set_yticks([1, 2, 5, 10], ["1", "2", "5", "10"])
     ax.legend(frameon=False)
-    fig.savefig(os.path.join(C.FIGURES, "noise.pdf"), bbox_inches="tight")
+    fig.savefig(os.path.join(C.FIGURES, "noise.pdf"), bbox_inches="tight", metadata={"CreationDate": None})
 
 
 if __name__ == "__main__":
