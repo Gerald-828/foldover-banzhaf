@@ -22,7 +22,7 @@ Data:
 | File | What it does |
 |---|---|
 | `core.py` | data sets, utilities, the designs (MSR, Hadamard, foldover, Rao-Hamming) and the estimators |
-| `baselines.py` | our re-implementation of GELS and OFA, following [watml/fastpvalue](https://github.com/watml/fastpvalue) and [watml/one-for-all](https://github.com/watml/one-for-all) |
+| `baselines.py` | our re-implementation of GELS and OFA, following [watml/fastpvalue](https://github.com/watml/fastpvalue) and [watml/one-for-all](https://github.com/watml/one-for-all); on the same subsets it gives the same values as the authors' code up to rounding error |
 | `mlp.py` | MLP utility; trains many small networks in parallel on the GPU (CUDA or Apple MPS, else CPU) |
 | `knn.py` | KNN utility and the closed form for its exact Banzhaf values |
 | `run_main.py` | main experiment (logistic regression and MLP utilities) |
