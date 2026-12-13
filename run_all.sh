@@ -1,4 +1,5 @@
 #!/bin/sh
+set -e
 # Reruns every experiment of the report, then the tables and figures.
 # Reference values already in results/ are reused; delete them to recompute from scratch.
 cd "$(dirname "$0")"

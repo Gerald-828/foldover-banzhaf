@@ -64,6 +64,6 @@ The first run of each setting computes reference values from 131,072 trainings a
 
 ## Notes
 
-- Every run uses a fixed seed, so deterministic utilities (`lr`, `det`, KNN) reproduce the saved numbers exactly. The noisy utilities (`sgd`, `noisy`) draw a fresh seed for every training on purpose, so their numbers change slightly from run to run.
+- Every run uses a fixed seed, so `lr`, `det` and KNN reproduce the saved numbers exactly. `sgd` draws a fresh seed for every training on purpose, so its numbers change slightly from run to run. `noisy` gives every MLP training a different initialization, but drawn from a fixed seed, so a rerun on the same device gives the same numbers.
 - MLP results can differ slightly between devices (CPU, CUDA, MPS).
 - In the code, `msr_pair` is paired sampling, `kb` is Kernel Banzhaf and `design` is the Hadamard design without foldover.
